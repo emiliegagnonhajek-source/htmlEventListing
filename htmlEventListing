@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Event Listing Page</title>
+    </head>
+    <body>
+        <main>
+            <section>
+
+            <h2>Upcoming Events</h2>
+
+            <article>
+                <h3>Summer Festival</h3>
+                <time datetime="2026-07-01">July 1, 2026</time>
+                <p>Location:</p>
+                <address>Central Park, New York, NY</address>
+                <p>Description: A fun-filled day with music, food, and activities for all ages.</p>
+            </article>
+
+            <article>
+                <h3>Art Exhibition</h3>
+                <time datetime="2026-08-15">August 15, 2026</time>
+                <p>Location:</p>
+                <address>Downtown Art Gallery, City Name</address>
+                <p>Description: Explore contemporary artworks from local and international artists.</p>
+            </article>
+
+            <article>
+                <h3>Tech Conference</h3>
+                <time datetime="2026-09-10">September 10, 2026</time>
+                <p>Location:</p>
+                <address>Convention Center, City Name</address>
+                <p>Description: Join industry leaders to discuss the latest trends in technology.</p>
+            </article>
+
+            </section>
+        </main>
+    </body>
+</html>
